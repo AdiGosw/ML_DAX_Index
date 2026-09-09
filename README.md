@@ -63,7 +63,7 @@ pip install yfinance pandas numpy matplotlib scikit-learn xgboost
 ## Usage
 
 ```
-python ml_dax_backtest.py
+python Index_analysis.py
 ```
 
 This will:
@@ -76,7 +76,7 @@ This will:
 To run just one model instead of both, build the pipeline directly:
 
 ```python
-from ml_dax_backtest import Config, MLDaxPipeline, RandomForestModel
+from Index_analysis import Config, MLDaxPipeline, RandomForestModel
 
 config = Config()
 pipeline = MLDaxPipeline(config)
@@ -95,7 +95,7 @@ strategy, selections = pipeline.run_model(RandomForestModel(config.features, con
 
 ## Configuration
 
-Key parameters can be adjusted in the `Config` class at the top of `ml_dax_backtest.py`:
+Key parameters can be adjusted in the `Config` class at the top of `Index_analysis.py`:
 
 | Parameter | Default | Description |
 | --- | --- | --- |
